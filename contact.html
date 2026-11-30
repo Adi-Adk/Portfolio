@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Aaditya Adhikari about projects, collaboration or opportunities.">
+  <title>Aaditya Adhikari | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Aaditya<span>.</span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+      <label class="nav-label" for="nav-toggle">Menu ☰</label>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <span class="eyebrow">Get in touch</span>
+        <h1>Have an idea? Let's talk.</h1>
+        <p>For project discussions, learning opportunities or just to say hello, send me a message.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container contact-grid">
+        <aside class="contact-panel">
+          <span class="eyebrow">Contact details</span>
+          <h2>Let's make something useful.</h2>
+          <p class="muted">I’m open to connecting with other learners, creators and people working on interesting ideas.</p>
+          <p class="contact-detail"><strong>Email</strong>your.email@example.com</p>
+          <p class="contact-detail"><strong>Location</strong>Kathmandu, Nepal</p>
+          <p class="contact-detail"><strong>Availability</strong>Open to learning and collaboration</p>
+          <h3>Find Kathmandu</h3>
+          <iframe class="map-frame" title="Map showing Kathmandu, Nepal" src="https://www.google.com/maps?q=Kathmandu,Nepal&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </aside>
+
+        <form class="contact-form" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+          <fieldset>
+            <legend>Your information</legend>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="name">Full name *</label>
+                <input id="name" name="name" type="text" placeholder="Your name" minlength="2" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+977 98XXXXXXXX" pattern="[+0-9 ()-]{7,20}">
+              </div>
+              <div class="form-field">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Choose a subject</option>
+                  <option value="project">Project discussion</option>
+                  <option value="collaboration">Collaboration</option>
+                  <option value="opportunity">Opportunity</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Preferences</legend>
+            <p>Preferred contact method</p>
+            <div class="choice-row">
+              <label><input type="radio" name="contact-method" value="email" checked> Email</label>
+              <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+            </div>
+            <p class="check-row"><input id="subscribe" name="subscribe" type="checkbox" value="yes"> <label for="subscribe">Subscribe to occasional updates</label></p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your message</legend>
+            <div class="form-field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." minlength="10" required></textarea>
+            </div>
+          </fieldset>
+          <button class="btn" type="submit">Send message ↗</button>
+          <p class="muted">Note: This demo form opens your email application. Replace the email address or connect a form service before publishing.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p class="footer-note">&copy; 2026 Aaditya Adhikari. Built with HTML &amp; CSS.</p>
+      <div class="social-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
